@@ -27,6 +27,11 @@
   <img src="assets/cross_morphology.png" alt="EIDO Ablation and Cross-Morphology Results" width="100%" />
 </p>
 
+## Demo Video
+
+- Watch inline in browser: **[EIDO Retargeting Showcase (poirotjin.github.io)](https://poirotjin.github.io/#eido)**
+- Direct video file in repo: [`assets/eido_demo.mp4`](assets/eido_demo.mp4)
+
 ---
 
 ## Release Roadmap
